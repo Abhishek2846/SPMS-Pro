@@ -1,0 +1,76 @@
+/* ============================================
+   SPMS Pro — Projects Portfolio Styling
+   ============================================ */
+
+.project-card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5;
+}
+
+.project-create-card {
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  height: 100%;
+  min-height: 250px; /* Match standard card height boundaries */
+  cursor: pointer;
+  background: transparent;
+  transition: all var(--transition-base);
+}
+
+.project-create-card:hover {
+  border-color: var(--neon-violet);
+  background: rgba(var(--neon-violet-rgb), 0.02);
+  transform: translateY(-3px);
+}
+
+.project-stats-footer {
+  margin-top: var(--space-8);
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--border-medium);
+  box-shadow: var(--glow-blue);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.project-stats-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.project-stat-footer-item {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Mobile responsive adjustments for stats footer */
+@media (max-width: 768px) {
+  .project-stats-footer {
+    padding: var(--space-4);
+  }
+  .project-stats-footer-inner {
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+}

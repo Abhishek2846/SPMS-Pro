@@ -1,0 +1,55 @@
+/* ============================================
+   SPMS Pro — Reports & Analytics Styling
+   ============================================ */
+
+.reports-page {
+  position: relative;
+}
+
+.reports-tabs {
+  display: flex;
+  gap: var(--space-2);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: var(--space-2);
+}
+
+.reports-tab {
+  padding: var(--space-2) var(--space-5);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border-bottom: 2px solid transparent;
+}
+
+.reports-tab:hover {
+  color: var(--text-primary);
+}
+
+.reports-tab.active {
+  color: var(--neon-violet);
+  border-bottom-color: var(--neon-violet);
+  text-shadow: 0 0 10px rgba(var(--neon-violet-rgb), 0.2);
+}
+
+.reports-donut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.reports-export-section {
+  position: relative;
+}
+
+.reports-chart-svg {
+  filter: drop-shadow(0px 0px 8px rgba(var(--neon-blue-rgb), 0.4));
+}

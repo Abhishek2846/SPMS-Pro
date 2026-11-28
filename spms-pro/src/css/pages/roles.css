@@ -1,0 +1,54 @@
+/* ============================================
+   SPMS Pro — Role Management Styling
+   ============================================ */
+
+.roles-hero {
+  border-left: 3px solid var(--neon-violet);
+}
+
+.roles-hero-accent {
+  position: absolute;
+  top: -100px;
+  right: -50px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: var(--neon-violet);
+  filter: blur(80px);
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.role-card {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.role-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-glow-violet);
+  box-shadow: var(--glow-violet);
+}
+
+.role-card-create {
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  height: 100%;
+  cursor: pointer;
+  background: transparent;
+  transition: all var(--transition-base);
+}
+
+.role-card-create:hover {
+  border-color: var(--neon-violet);
+  background: rgba(var(--neon-violet-rgb), 0.02);
+  transform: translateY(-3px);
+}
